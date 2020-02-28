@@ -6,12 +6,8 @@ GITFN_PUSH 	Pushes the committed files in the local repository to the remote rep
 GITFN_NEW_BRANCH 	Creates a Git branch
 Here's an example program that clones (that is, copies into a local space) a repository that contains code samples 
 
-
-* `data _null_;
-*  version = gitfn_version();
-*  put version=;             
-*  
-*  rc = gitfn_clone("https://github.com/sascommunities/sas-dummy-blog/",
-*    "c:\Projects\sas-dummy-blog");
-*  put rc=;
-* run;`
+ `data _null_;  version = gitfn_version();  put version=;               
+  rc = gitfn_clone("https://github.com/sascommunities/sas-dummy-blog/",
+ "c:\Projects\sas-dummy-blog");
+  put rc=;
+ run;`
